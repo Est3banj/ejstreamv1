@@ -1,0 +1,321 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:2:1-17:12
+INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:2:1-17:12
+INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:2:1-17:12
+INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:2:1-17:12
+MERGED from [androidx.navigation:navigation-common:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/9cafbb545361f95454aa7b1bea7f070a/transformed/navigation-common-2.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/b35f0f90690ff8799a1850fb9bd3e550/transformed/navigation-runtime-2.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/6fddeba38eef0381f7bdb52611df418e/transformed/navigation-common-ktx-2.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0c2cbb19072905ab2fef99b1cf6a9b45/transformed/navigation-runtime-ktx-2.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/ec983878fe8e2fa98e994a34f3b157cc/transformed/navigation-compose-2.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7244a9aa402c15f1181f3b9320d5f9d6/transformed/activity-1.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f62cd1da5da36260ebef62997344e42e/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/5eb4099efac35ff736ce6b8ab32ba59e/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/1891ac05652509f94900bedea0d435b9/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/2f6b32e59e88625d11ebbba3f53ad13c/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0e199eeb1f7ba63264b50d8af13baf76/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8f33b9b9434b39396f3a01515a656789/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d40a55f7146e26dd087368195d54e4d4/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/85a4f364f497a3d9bccfbdd900959472/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f0a9b36ea60b5403b84cb08b096e0df5/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e1114122728d4cfd9206b1aff209b78c/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0b27a1f1e3e27b98e9777e23b496ba33/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/dca8fe3f6824bf5826baf161941c3944/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/b040eba379e8d73a64cddd7cbc61bebd/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/3f005931a24f252c43a746f82e18ef21/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4e453a1e65b89e67c3a9e76b8cd543d6/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7886aea8ca18f9f5012ad24f426eb330/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f0274f56e3b96c62bc2d67dfe5eb652d/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d23a8cb5d1ba459be7557d1cffbfe187/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/702049818bbdc1e06edc47298d33f89a/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/80e907df64ae6b7e518094b6619620a7/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/9be44b3c32b52d5e932669f83bf9c2f1/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4b9e10761c66567c557e54736168b693/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/3befe645a307c3ee2eba72c69a8c64ae/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/58d76a1a651992637e7add424ef8b48c/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/56f8ddcc99237e8e40af329d52c19a90/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/92e7d31a2e0bf399908b2e9e6486c2de/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/133adc08ab65047638f986f8098d4bc1/transformed/lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a388fb5c8bd185ce39a5d4c9935eb39e/transformed/lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e2f9a7723e92ad133c778fd914e9c468/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/24cd426471fa77604dbc449d7c8be60d/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/5ac3e26f4a9ecf023940e8f3851fabb7/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/56ceda44ca62adcf9d97ed6254424638/transformed/activity-ktx-1.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a097db751478a741e7cce0d3b537413f/transformed/activity-compose-1.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/edf45c96ae09ef4dab8bba9a85eb560f/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4b634a6ac15d8679e9ee9ddaa46c10c7/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8f80f1f9a702d34b75131befd20d9953/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/494c70d9cc1c9d2820c056241859a4c1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/28bd28c4db7657086cf4cbeb1509357f/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e19e3655857e84b9aa4bbdb78cf8d1b1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d1ffaa7a16fcd73e23629b2fb20402c2/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e312f152cf57e31b71e1933e4f870fd9/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:3:5-16:19
+INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:3:5-16:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/494c70d9cc1c9d2820c056241859a4c1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/494c70d9cc1c9d2820c056241859a4c1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e19e3655857e84b9aa4bbdb78cf8d1b1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e19e3655857e84b9aa4bbdb78cf8d1b1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:6:9-32
+	android:icon
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:5:9-43
+	android:allowBackup
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:4:9-35
+	android:theme
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:8:9-45
+activity#com.esteban.ejtream.MainActivity
+ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:9:9-15:20
+	android:exported
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:10:13-36
+	android:name
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:9:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:11:13-14:29
+action#android.intent.action.MAIN
+ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:12:17-69
+	android:name
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:12:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:13:17-77
+	android:name
+		ADDED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml:13:27-74
+uses-sdk
+INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml
+INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/9cafbb545361f95454aa7b1bea7f070a/transformed/navigation-common-2.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/9cafbb545361f95454aa7b1bea7f070a/transformed/navigation-common-2.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/b35f0f90690ff8799a1850fb9bd3e550/transformed/navigation-runtime-2.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/b35f0f90690ff8799a1850fb9bd3e550/transformed/navigation-runtime-2.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/6fddeba38eef0381f7bdb52611df418e/transformed/navigation-common-ktx-2.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/6fddeba38eef0381f7bdb52611df418e/transformed/navigation-common-ktx-2.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0c2cbb19072905ab2fef99b1cf6a9b45/transformed/navigation-runtime-ktx-2.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0c2cbb19072905ab2fef99b1cf6a9b45/transformed/navigation-runtime-ktx-2.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/ec983878fe8e2fa98e994a34f3b157cc/transformed/navigation-compose-2.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/ec983878fe8e2fa98e994a34f3b157cc/transformed/navigation-compose-2.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7244a9aa402c15f1181f3b9320d5f9d6/transformed/activity-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7244a9aa402c15f1181f3b9320d5f9d6/transformed/activity-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f62cd1da5da36260ebef62997344e42e/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f62cd1da5da36260ebef62997344e42e/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/5eb4099efac35ff736ce6b8ab32ba59e/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/5eb4099efac35ff736ce6b8ab32ba59e/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/1891ac05652509f94900bedea0d435b9/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/1891ac05652509f94900bedea0d435b9/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/2f6b32e59e88625d11ebbba3f53ad13c/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/2f6b32e59e88625d11ebbba3f53ad13c/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0e199eeb1f7ba63264b50d8af13baf76/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0e199eeb1f7ba63264b50d8af13baf76/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8f33b9b9434b39396f3a01515a656789/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8f33b9b9434b39396f3a01515a656789/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d40a55f7146e26dd087368195d54e4d4/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d40a55f7146e26dd087368195d54e4d4/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/85a4f364f497a3d9bccfbdd900959472/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/85a4f364f497a3d9bccfbdd900959472/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f0a9b36ea60b5403b84cb08b096e0df5/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f0a9b36ea60b5403b84cb08b096e0df5/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e1114122728d4cfd9206b1aff209b78c/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e1114122728d4cfd9206b1aff209b78c/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0b27a1f1e3e27b98e9777e23b496ba33/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0b27a1f1e3e27b98e9777e23b496ba33/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/dca8fe3f6824bf5826baf161941c3944/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/dca8fe3f6824bf5826baf161941c3944/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/b040eba379e8d73a64cddd7cbc61bebd/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/b040eba379e8d73a64cddd7cbc61bebd/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/3f005931a24f252c43a746f82e18ef21/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/3f005931a24f252c43a746f82e18ef21/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4e453a1e65b89e67c3a9e76b8cd543d6/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4e453a1e65b89e67c3a9e76b8cd543d6/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7886aea8ca18f9f5012ad24f426eb330/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7886aea8ca18f9f5012ad24f426eb330/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f0274f56e3b96c62bc2d67dfe5eb652d/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f0274f56e3b96c62bc2d67dfe5eb652d/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d23a8cb5d1ba459be7557d1cffbfe187/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d23a8cb5d1ba459be7557d1cffbfe187/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/702049818bbdc1e06edc47298d33f89a/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/702049818bbdc1e06edc47298d33f89a/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/80e907df64ae6b7e518094b6619620a7/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/80e907df64ae6b7e518094b6619620a7/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/9be44b3c32b52d5e932669f83bf9c2f1/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/9be44b3c32b52d5e932669f83bf9c2f1/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4b9e10761c66567c557e54736168b693/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4b9e10761c66567c557e54736168b693/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/3befe645a307c3ee2eba72c69a8c64ae/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/3befe645a307c3ee2eba72c69a8c64ae/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/58d76a1a651992637e7add424ef8b48c/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/58d76a1a651992637e7add424ef8b48c/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/56f8ddcc99237e8e40af329d52c19a90/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/56f8ddcc99237e8e40af329d52c19a90/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/92e7d31a2e0bf399908b2e9e6486c2de/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/92e7d31a2e0bf399908b2e9e6486c2de/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/133adc08ab65047638f986f8098d4bc1/transformed/lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/133adc08ab65047638f986f8098d4bc1/transformed/lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a388fb5c8bd185ce39a5d4c9935eb39e/transformed/lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a388fb5c8bd185ce39a5d4c9935eb39e/transformed/lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e2f9a7723e92ad133c778fd914e9c468/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e2f9a7723e92ad133c778fd914e9c468/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/24cd426471fa77604dbc449d7c8be60d/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/24cd426471fa77604dbc449d7c8be60d/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/5ac3e26f4a9ecf023940e8f3851fabb7/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/5ac3e26f4a9ecf023940e8f3851fabb7/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/56ceda44ca62adcf9d97ed6254424638/transformed/activity-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/56ceda44ca62adcf9d97ed6254424638/transformed/activity-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a097db751478a741e7cce0d3b537413f/transformed/activity-compose-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a097db751478a741e7cce0d3b537413f/transformed/activity-compose-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/edf45c96ae09ef4dab8bba9a85eb560f/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/edf45c96ae09ef4dab8bba9a85eb560f/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4b634a6ac15d8679e9ee9ddaa46c10c7/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4b634a6ac15d8679e9ee9ddaa46c10c7/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8f80f1f9a702d34b75131befd20d9953/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8f80f1f9a702d34b75131befd20d9953/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/494c70d9cc1c9d2820c056241859a4c1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/494c70d9cc1c9d2820c056241859a4c1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/28bd28c4db7657086cf4cbeb1509357f/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/28bd28c4db7657086cf4cbeb1509357f/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e19e3655857e84b9aa4bbdb78cf8d1b1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e19e3655857e84b9aa4bbdb78cf8d1b1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d1ffaa7a16fcd73e23629b2fb20402c2/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d1ffaa7a16fcd73e23629b2fb20402c2/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e312f152cf57e31b71e1933e4f870fd9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e312f152cf57e31b71e1933e4f870fd9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e19e3655857e84b9aa4bbdb78cf8d1b1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e19e3655857e84b9aa4bbdb78cf8d1b1/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.esteban.ejtream.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.esteban.ejtream.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

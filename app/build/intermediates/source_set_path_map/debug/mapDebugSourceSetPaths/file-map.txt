@@ -1,0 +1,55 @@
+com.esteban.ejtream.app-ui-text-release-0 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0b27a1f1e3e27b98e9777e23b496ba33/transformed/ui-text-release/res
+com.esteban.ejtream.app-navigation-runtime-ktx-2.8.0-1 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0c2cbb19072905ab2fef99b1cf6a9b45/transformed/navigation-runtime-ktx-2.8.0/res
+com.esteban.ejtream.app-ui-tooling-data-release-2 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/0e199eeb1f7ba63264b50d8af13baf76/transformed/ui-tooling-data-release/res
+com.esteban.ejtream.app-lifecycle-viewmodel-savedstate-2.8.4-3 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/133adc08ab65047638f986f8098d4bc1/transformed/lifecycle-viewmodel-savedstate-2.8.4/res
+com.esteban.ejtream.app-core-ktx-1.13.1-4 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/1891ac05652509f94900bedea0d435b9/transformed/core-ktx-1.13.1/res
+com.esteban.ejtream.app-lifecycle-viewmodel-compose-release-5 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/24cd426471fa77604dbc449d7c8be60d/transformed/lifecycle-viewmodel-compose-release/res
+com.esteban.ejtream.app-animation-core-release-6 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/2f6b32e59e88625d11ebbba3f53ad13c/transformed/animation-core-release/res
+com.esteban.ejtream.app-lifecycle-runtime-compose-release-7 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/3befe645a307c3ee2eba72c69a8c64ae/transformed/lifecycle-runtime-compose-release/res
+com.esteban.ejtream.app-material-icons-core-release-8 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/3f005931a24f252c43a746f82e18ef21/transformed/material-icons-core-release/res
+com.esteban.ejtream.app-runtime-saveable-release-9 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4b634a6ac15d8679e9ee9ddaa46c10c7/transformed/runtime-saveable-release/res
+com.esteban.ejtream.app-savedstate-1.2.1-10 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4b9e10761c66567c557e54736168b693/transformed/savedstate-1.2.1/res
+com.esteban.ejtream.app-material-icons-extended-release-11 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/4e453a1e65b89e67c3a9e76b8cd543d6/transformed/material-icons-extended-release/res
+com.esteban.ejtream.app-activity-ktx-1.9.0-12 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/56ceda44ca62adcf9d97ed6254424638/transformed/activity-ktx-1.9.0/res
+com.esteban.ejtream.app-lifecycle-runtime-release-13 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/56f8ddcc99237e8e40af329d52c19a90/transformed/lifecycle-runtime-release/res
+com.esteban.ejtream.app-lifecycle-livedata-core-2.8.4-14 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/58d76a1a651992637e7add424ef8b48c/transformed/lifecycle-livedata-core-2.8.4/res
+com.esteban.ejtream.app-ui-release-15 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/5ac3e26f4a9ecf023940e8f3851fabb7/transformed/ui-release/res
+com.esteban.ejtream.app-customview-poolingcontainer-1.0.0-16 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/5eb4099efac35ff736ce6b8ab32ba59e/transformed/customview-poolingcontainer-1.0.0/res
+com.esteban.ejtream.app-navigation-common-ktx-2.8.0-17 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/6fddeba38eef0381f7bdb52611df418e/transformed/navigation-common-ktx-2.8.0/res
+com.esteban.ejtream.app-core-1.13.1-18 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/708de27601403c4ff4089e9986728893/transformed/core-1.13.1/res
+com.esteban.ejtream.app-activity-1.9.0-19 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7244a9aa402c15f1181f3b9320d5f9d6/transformed/activity-1.9.0/res
+com.esteban.ejtream.app-material-ripple-release-20 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7886aea8ca18f9f5012ad24f426eb330/transformed/material-ripple-release/res
+com.esteban.ejtream.app-lifecycle-process-2.8.4-21 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/7ab6c119b3534350f0edaf8a5377433e/transformed/lifecycle-process-2.8.4/res
+com.esteban.ejtream.app-graphics-path-1.0.1-22 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/80e907df64ae6b7e518094b6619620a7/transformed/graphics-path-1.0.1/res
+com.esteban.ejtream.app-ui-tooling-preview-release-23 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/85a4f364f497a3d9bccfbdd900959472/transformed/ui-tooling-preview-release/res
+com.esteban.ejtream.app-ui-tooling-release-24 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8d10768194c95eb36375b35041822453/transformed/ui-tooling-release/res
+com.esteban.ejtream.app-ui-unit-release-25 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8f33b9b9434b39396f3a01515a656789/transformed/ui-unit-release/res
+com.esteban.ejtream.app-annotation-experimental-1.4.1-26 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/8f80f1f9a702d34b75131befd20d9953/transformed/annotation-experimental-1.4.1/res
+com.esteban.ejtream.app-lifecycle-viewmodel-release-27 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/92e7d31a2e0bf399908b2e9e6486c2de/transformed/lifecycle-viewmodel-release/res
+com.esteban.ejtream.app-savedstate-ktx-1.2.1-28 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/9be44b3c32b52d5e932669f83bf9c2f1/transformed/savedstate-ktx-1.2.1/res
+com.esteban.ejtream.app-navigation-common-2.8.0-29 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/9cafbb545361f95454aa7b1bea7f070a/transformed/navigation-common-2.8.0/res
+com.esteban.ejtream.app-activity-compose-1.9.0-30 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a097db751478a741e7cce0d3b537413f/transformed/activity-compose-1.9.0/res
+com.esteban.ejtream.app-profileinstaller-1.3.1-31 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a362b773e51e8e963337f177b9ada906/transformed/profileinstaller-1.3.1/res
+com.esteban.ejtream.app-lifecycle-viewmodel-ktx-2.8.4-32 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/a388fb5c8bd185ce39a5d4c9935eb39e/transformed/lifecycle-viewmodel-ktx-2.8.4/res
+com.esteban.ejtream.app-material-release-33 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/b040eba379e8d73a64cddd7cbc61bebd/transformed/material-release/res
+com.esteban.ejtream.app-navigation-runtime-2.8.0-34 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/b35f0f90690ff8799a1850fb9bd3e550/transformed/navigation-runtime-2.8.0/res
+com.esteban.ejtream.app-emoji2-1.3.0-35 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/c78d1ac5e6b22b4404d15d912c5609a2/transformed/emoji2-1.3.0/res
+com.esteban.ejtream.app-foundation-layout-release-36 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d23a8cb5d1ba459be7557d1cffbfe187/transformed/foundation-layout-release/res
+com.esteban.ejtream.app-ui-geometry-release-37 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/d40a55f7146e26dd087368195d54e4d4/transformed/ui-geometry-release/res
+com.esteban.ejtream.app-ui-graphics-release-38 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/dca8fe3f6824bf5826baf161941c3944/transformed/ui-graphics-release/res
+com.esteban.ejtream.app-ui-util-release-39 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e1114122728d4cfd9206b1aff209b78c/transformed/ui-util-release/res
+com.esteban.ejtream.app-startup-runtime-1.1.1-40 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e19e3655857e84b9aa4bbdb78cf8d1b1/transformed/startup-runtime-1.1.1/res
+com.esteban.ejtream.app-lifecycle-runtime-ktx-release-41 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e2f9a7723e92ad133c778fd914e9c468/transformed/lifecycle-runtime-ktx-release/res
+com.esteban.ejtream.app-core-runtime-2.2.0-42 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/e312f152cf57e31b71e1933e4f870fd9/transformed/core-runtime-2.2.0/res
+com.esteban.ejtream.app-navigation-compose-2.8.0-43 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/ec983878fe8e2fa98e994a34f3b157cc/transformed/navigation-compose-2.8.0/res
+com.esteban.ejtream.app-runtime-release-44 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/edf45c96ae09ef4dab8bba9a85eb560f/transformed/runtime-release/res
+com.esteban.ejtream.app-animation-release-45 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f0274f56e3b96c62bc2d67dfe5eb652d/transformed/animation-release/res
+com.esteban.ejtream.app-foundation-release-46 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f0a9b36ea60b5403b84cb08b096e0df5/transformed/foundation-release/res
+com.esteban.ejtream.app-material3-release-47 /Users/esteban/.gradle/caches/9.0-milestone-1/transforms/f62cd1da5da36260ebef62997344e42e/transformed/material3-release/res
+com.esteban.ejtream.app-pngs-48 /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/build/generated/res/pngs/debug
+com.esteban.ejtream.app-resValues-49 /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/build/generated/res/resValues/debug
+com.esteban.ejtream.app-packageDebugResources-50 /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.esteban.ejtream.app-packageDebugResources-51 /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.esteban.ejtream.app-debug-52 /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.esteban.ejtream.app-debug-53 /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/debug/res
+com.esteban.ejtream.app-main-54 /Users/esteban/Library/CloudStorage/OneDrive-SENA/SENA- ANALISIS Y DESARROLLO DE SOFTWARE/EJECUSION 2025/GUIA 8/EjtreamApp/app/src/main/res
